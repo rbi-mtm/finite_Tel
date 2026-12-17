@@ -37,3 +37,27 @@ We perform the harmonic phonon calculations using the **phonons.py** script from
 To include the anharmonic effects, through the ionic temperatures, when we calculate the phonon dispersions we have used [**SSCHA**](https://sscha.eu/). We have performed the calculations where the electronic temperature is set to 0K and the ionic one changes using the **1H_NbSe2_SSCHA.py** script from the **python_scripts** directory. To perform the calculations with **SSCHA** where we also include electronic temperatures we have used the **1H_NbSe2_laser.py** script from the **python_scripts** directory.<br>
 
 All of the phonon calculations are done with the **c2db-12553.json** unit cell as the starting point.
+
+## How to cite
+
+If you use these scripts, data or models, please cite the paper:
+
+> L. Benić, F. Grasselli, C. Ben Mahmoud, D. Novko, I. Lončarić, *Machine Learning Model for Efficient Nonthermal Tuning of the Charge Density Wave in Monolayer NbSe<sub>2</sub>*, J. Chem. Theory Comput. 21, 8130–8141 (2025), [doi:10.1021/acs.jctc.5c00959](https://doi.org/10.1021/acs.jctc.5c00959).
+
+```bibtex
+@article{10.1021/acs.jctc.5c00959,
+  author   = {Benić, Luka and Grasselli, Federico and Ben Mahmoud, Chiheb and Novko, Dino and Lončarić, Ivor},
+  title    = {Machine Learning Model for Efficient Nonthermal Tuning of the Charge Density Wave in Monolayer NbSe2},
+  journal  = {Journal of Chemical Theory and Computation},
+  volume   = {21},
+  number   = {16},
+  pages    = {8130-8141},
+  year     = {2025},
+  month    = {08},
+  abstract = {Understanding and controlling the charge density wave (CDW) phase diagram of transition-metal dichalcogenides are long-studied problems in condensed matter physics. However, due to the complex involvement of electron and lattice degrees of freedom and pronounced anharmonicity, theoretical simulations of the CDW phase diagram at the density-functional-theory level are often numerically demanding. To reduce the computational cost of first-principles modeling by orders of magnitude, we have developed an electronic free-energy machine learning model for monolayer NbSe2 that allows us to control the electronic temperature as a parameter of the model. The ionic temperature is modeled via the stochastic self-consistent harmonic approximation. Our approach relies on a machine learning model of the electronic density of states and zero-temperature interatomic potential. This allows us to explore the CDW phase diagram of monolayer NbSe2 both under thermal and laser-induced nonthermal conditions. Our study provides an accurate estimate of the CDW transition temperature at low cost and can disentangle the role of hot electrons and phonons in the nonthermal ultrafast melting process of the CDW phase in NbSe2.},
+  issn     = {1549-9618},
+  doi      = {10.1021/acs.jctc.5c00959},
+  url      = {https://doi.org/10.1021/acs.jctc.5c00959},
+  eprint   = {https://pubs.acs.org/jctcce/article-pdf/21/16/8130/41269152/ct5c00959.pdf}
+}
+```
